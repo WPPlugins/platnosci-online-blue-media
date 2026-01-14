@@ -2,8 +2,8 @@
 Contributors: inspirelabs
 Tags: woocommerce, bluemedia, autopay
 Requires at least: 6.0
-Tested up to: 6.8.3
-Stable tag: 4.7.1
+Tested up to: 6.9
+Stable tag: 4.8
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -80,6 +80,14 @@ Wartości Identyfikatora serwisu oraz Klucza konfiguracyjnego są różne dla ś
 
 
 == Changelog ==
+
+### 4.8.0 (14 January 2026) ###
+* Translations of the plugin into Spanish, Italian and German have been added.
+* The ability to edit the name and description of payment methods in the administration panel and their presentation on the checkout page has been added.
+* Support for saving and reading the display order of payment methods on the checkout page has been added.
+* The frontend layer has been adjusted to present payment methods according to the configured order on checkout.
+* Paywall v3 – better support for payment option grouping.
+* The ‘Test Connection’ function has been expanded with additional verification of the shop configuration on the customer's side.
 
 ### 4.7.1 (20 November 2025) ###
 * Changes to messages for test connection for the new supported version of PHP 8.3

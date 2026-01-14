@@ -4,10 +4,10 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticIniteebd8837611a2fbc14b20aae1df81b5f
+class ComposerStaticInit5464fa84b05c54432feb4ff04213da6a
 {
     public static $prefixLengthsPsr4 = array (
-        'I' => 
+        'I' =>
         array (
             'Isolated\\BlueMedia\\Ilabs\\Ilabs_Plugin\\' => 38,
             'Ilabs\\BM_Woocommerce\\' => 21,
@@ -15,11 +15,11 @@ class ComposerStaticIniteebd8837611a2fbc14b20aae1df81b5f
     );
 
     public static $prefixDirsPsr4 = array (
-        'Isolated\\BlueMedia\\Ilabs\\Ilabs_Plugin\\' => 
+        'Isolated\\BlueMedia\\Ilabs\\Ilabs_Plugin\\' =>
         array (
             0 => __DIR__ . '/..' . '/isolated-ilabs-plugin/ilabs-plugin/src',
         ),
-        'Ilabs\\BM_Woocommerce\\' => 
+        'Ilabs\\BM_Woocommerce\\' =>
         array (
             0 => __DIR__ . '/../..' . '/src',
         ),
@@ -235,9 +235,9 @@ class ComposerStaticIniteebd8837611a2fbc14b20aae1df81b5f
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticIniteebd8837611a2fbc14b20aae1df81b5f::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticIniteebd8837611a2fbc14b20aae1df81b5f::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticIniteebd8837611a2fbc14b20aae1df81b5f::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit5464fa84b05c54432feb4ff04213da6a::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit5464fa84b05c54432feb4ff04213da6a::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit5464fa84b05c54432feb4ff04213da6a::$classMap;
 
         }, null, ClassLoader::class);
     }

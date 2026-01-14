@@ -1135,7 +1135,7 @@ msgstr "1. Zaloguj się do Google Analytics i kliknij „Administrator” w lewy
 
 #: templates/settings_ga4_modals.php:11
 msgid "2. In the ‘Collecting and modifying data’ section, click ‘Data streams’."
-msgstr "2. W sekcji "Zbieranie i modyfikowanie danych" kliknij "Strumienie danych"."
+msgstr "2. W sekcji \"Zbieranie i modyfikowanie danych\" kliknij \"Strumienie danych\"."
 
 #: templates/settings_ga4_modals.php:13
 #: templates/settings_ga4_modals.php:30
@@ -1196,3 +1196,46 @@ msgstr "Nie udało się załadować listy usług dla Merchanta. Może to być ch
 msgid "let us know."
 msgstr "daj nam znać."
 
+#: templates/settings_advanced-sidebar:7
+msgid "https://developers.autopay.pl/en/online/plugins/woocomerce#692d957630b53"
+msgstr "https://developers.autopay.pl/online/wtyczki/woocommerce#692d95a27af7d"
+
+#: templates/settings_field_contact:47
+msgid "https://developers.autopay.pl/en/online/plugins/woocomerce#692d957630b07"
+msgstr "https://developers.autopay.pl/online/wtyczki/woocommerce?utm_campaign=help&utm_source=woocommerce_panel&utm_medium=text_link#skonfiguruj-wtyczkę"
+
+#: templates/settings_field_contact:53
+msgid "https://developers.autopay.pl/en/online/plugins/woocomerce#692d957630b13"
+msgstr "https://developers.autopay.pl/online/wtyczki/woocommerce?utm_campaign=help&utm_source=woocommerce_panel&utm_medium=text_link#najczęściej-zadawane-pytania"
+
+#: src/Domain/Service/Settings/WC_Form_Fields_Integration.php:117
+msgid "https://autopay.eu/products/data/ads"
+msgstr "https://autopay.pl/oferta/reklama-produktow-w-google-i-meta"
+
+#: src/Domain/Service/Settings/WC_Form_Fields_Integration.php:181
+msgid "https://developers.autopay.pl/kontakt?utm_campaign=help&utm_source=woocommerce_panel&utm_medium=text_link"
+msgstr "https://developers.autopay.pl/kontakt?utm_campaign=help&utm_source=woocommerce_panel&utm_medium=text_link"
+
+#: src/Domain/Service/Settings/WC_Form_Fields_Integration.php:217
+#: src/Domain/Service/Settings/WC_Form_Fields_Integration.php:371
+#: src/Domain/Service/Settings/WC_Form_Fields_Integration.php:432
+#: src/Domain/Service/Settings/WC_Form_Fields_Integration.php:591
+msgid "https://developers.autopay.pl/en/online/plugins/woocomerce#692d97171d07c"
+msgstr "https://developers.autopay.pl/online/wtyczki/woocommerce#ustawienia-p%C5%82atno%C5%9Bci"
+
+#: src/Domain/Service/Settings/WC_Form_Fields_Integration.php:217
+#: src/Domain/Service/Settings/WC_Form_Fields_Integration.php:282
+#: src/Domain/Service/Settings/WC_Form_Fields_Integration.php:303
+#: src/Domain/Service/Settings/WC_Form_Fields_Integration.php:324
+msgid "https://developers.autopay.pl/en/online/portal-autopay-en"
+msgstr "https://developers.autopay.pl/online/portal-autopay?utm_campaign=help&utm_source=woocommerce_panel&utm_medium=text_link#serwis"
+
+msgid "Appearance"
+msgstr "Wygląd"
+
+#: src/Domain/Service/Settings/Settings_Tabs.php:55
+msgid "Advanced"
+msgstr "Zaawansowane"
+
+msgid "Title and description have been reset to defaults."
+msgstr "Tytuł i opis zostały ustawione domyślnie."
