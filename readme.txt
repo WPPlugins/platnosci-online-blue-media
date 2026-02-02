@@ -3,7 +3,7 @@ Contributors: inspirelabs
 Tags: woocommerce, bluemedia, autopay
 Requires at least: 6.0
 Tested up to: 6.9
-Stable tag: 4.8
+Stable tag: 4.8.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -32,14 +32,16 @@ Autopay to moduł płatności umożliwiający realizację transakcji bezgotówko
 - płatności odroczone i ratalne
 - natywna integracja z Google Analytics 4 z poziomu wtyczki płatniczej Autopay
 - automatyczna weryfikacja poprawności konfiguracji danych autoryzacyjnych we wtyczce
+- wielojęzyczność – automatyczne dopasowanie do języka sklepu (EN, DE, IT, ES), a w przypadku innych języków – interfejs w języku angielskim
+- możliwość ręcznej zmiany kolejności metod płatności Autopay w panelu WooCommerce metodą drag & drop
 
 [Zarejestruj swój sklep!](https://autopay.pl/oferta/platnosci-online?utm_campaign=woocommerce&utm_source=woocommerce_description&utm_medium=offer_cta#kalkulator)
 
 
 **Wymagania**
 
-- WordPress – przetestowane na wersjach od 6.0 do 6.8.3
-- Wtyczka WooCommerce – przetestowano na wersjach od 8.1 do 10.2.2
+- WordPress – przetestowane na wersjach od 6.0 do 6.9
+- Wtyczka WooCommerce – przetestowano na wersjach od 8.1 do 10.4.3
 
 == Installation	 ==
 
@@ -80,6 +82,14 @@ Wartości Identyfikatora serwisu oraz Klucza konfiguracyjnego są różne dla ś
 
 
 == Changelog ==
+
+### 4.8.1 (2 February 2026) ###
+* Added support for additional currencies: USD (US Dollar) and GBP (British Pound).
+* Improvements in ITN processing
+* Updated library versions (php-ga4-mp, GuzzleHTTP)
+* Fixed handling of unsupported currencies
+* Fixed in the “Login during checkout” flow
+* Minor fixes and improvements
 
 ### 4.8.0 (14 January 2026) ###
 * Translations of the plugin into Spanish, Italian and German have been added.
