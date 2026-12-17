@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'inspirelabs/bluemedia-woocommerce',
-        'pretty_version' => 'v5.1.2',
-        'version' => '5.1.2.0',
-        'reference' => '96ea6b217ee9cdf1cee522e69a3fd4dd4dcab5c8',
+        'pretty_version' => 'v5.2.0',
+        'version' => '5.2.0.0',
+        'reference' => '850f7edf8c7768123d9b2a40405bf6c8eb0e8185',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'inspirelabs/bluemedia-woocommerce' => array(
-            'pretty_version' => 'v5.1.2',
-            'version' => '5.1.2.0',
-            'reference' => '96ea6b217ee9cdf1cee522e69a3fd4dd4dcab5c8',
+            'pretty_version' => 'v5.2.0',
+            'version' => '5.2.0.0',
+            'reference' => '850f7edf8c7768123d9b2a40405bf6c8eb0e8185',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
